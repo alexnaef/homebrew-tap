@@ -1,6 +1,6 @@
 cask "window-templates" do
   version "0.1.0"
-  sha256 "1f6803046b8b557cd806452a235f8b45bacb773fb582a04d78efcad48d4fd57b"
+  sha256 "32648a4f1ec3199bd3216d091c875c97791efc42ed863f159837d0500119b30a"
 
   url "https://github.com/alexnaef/claudetism/releases/download/v#{version}/WindowTemplates.zip"
   name "Window Templates"
